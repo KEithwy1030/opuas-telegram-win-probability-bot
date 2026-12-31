@@ -11,7 +11,7 @@ to your Telegram group:
 > Home 71% · Draw 19% · Away 10%
 > Match card · Data: OPUAS
 
-Data comes from the [OPUAS football data API](https://opuas.kaimoweb.cloud/?utm_source=github_card_bot)
+Data comes from the [OPUAS live win probability API](https://opuas.kaimoweb.cloud/live-win-probability-api?utm_source=github_opuas-telegram-win-probability-bot)
 (live win probability, xG, event timelines across the top-5 European
 leagues, UEFA cups, Eliteserien and Superliga). The bot is a single
 Python file, standard library only — no `pip install`, nothing to build.
@@ -37,9 +37,9 @@ You need two free things: a Telegram bot token and an OPUAS API key.
 
 **3. Get a free OPUAS API key**
 
-- Go to [opuas.kaimoweb.cloud](https://opuas.kaimoweb.cloud/?utm_source=github_card_bot)
+- Go to the [free live win probability API page](https://opuas.kaimoweb.cloud/free-live-win-probability-api?utm_source=github_opuas-telegram-win-probability-bot)
   and claim the Free key with any email — no card. Free = 1,000 API
-  calls/day, all endpoints. API docs: [opuas.kaimoweb.cloud/api-docs](https://opuas.kaimoweb.cloud/api-docs).
+  calls/day, all endpoints; paid plans from $29/mo. No odds data. API docs: [opuas.kaimoweb.cloud/api-docs](https://opuas.kaimoweb.cloud/api-docs).
 
 **4. Run it**
 
@@ -61,6 +61,16 @@ No keys yet? See a sample alert first — no network, no signup:
 ```bash
 python3 bot.py --demo
 ```
+
+## Data guides
+
+- [Football Data API overview](https://opuas.kaimoweb.cloud/football-data-api?utm_source=github_opuas-telegram-win-probability-bot) — coverage, pricing (Free 1,000/day, no card; paid from $29/mo), endpoints
+- [Live Win Probability API](https://opuas.kaimoweb.cloud/live-win-probability-api?utm_source=github_opuas-telegram-win-probability-bot) — minute-by-minute home/draw/away curve this bot polls
+- [Free Live Win Probability API](https://opuas.kaimoweb.cloud/free-live-win-probability-api?utm_source=github_opuas-telegram-win-probability-bot) — free tier details, no credit card
+- [xG API](https://opuas.kaimoweb.cloud/xg-api?utm_source=github_opuas-telegram-win-probability-bot) — every shot with xG, xGOT and coordinates
+- [Pass Network API](https://opuas.kaimoweb.cloud/pass-network-api?utm_source=github_opuas-telegram-win-probability-bot) — player nodes + weighted pass edges per match
+- [实时胜率 API（中文）](https://opuas.kaimoweb.cloud/zh/live-win-probability-api?utm_source=github_opuas-telegram-win-probability-bot) — 逐分钟主胜 / 平 / 客胜曲线
+- [免费足球数据 API（中文）](https://opuas.kaimoweb.cloud/zh/free-football-data-api?utm_source=github_opuas-telegram-win-probability-bot) — 免费额度与接入说明
 
 ## Tuning
 
